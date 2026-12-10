@@ -13,19 +13,36 @@ export type Project = {
 };
 
 export const projects: Project[] = [
-  {
-    slug: "booking-saas-platform",
-    title: "Booking SaaS Platform",
-    kind: "Web application",
-    year: 2025,
-    summary: "An online booking tool for small service businesses.",
-    problem:
-      "Teams were managing appointments by phone and spreadsheets, which caused double bookings and wasted hours every week.",
-    role: "Designed the architecture, built the front end and back end, and deployed to production on Vercel.",
-    result: "Cut load times in half and reached 2,000 active users within six months.",
-    stack: ["Next.js", "React", "Node.js", "PostgreSQL"],
-    links: { live: "https://example.com", repo: "https://github.com/EustacheH90/project" },
+  
+{
+  slug: "sira-transport-booking-platform",
+  title: "Sira – Transport Booking Platform",
+  kind: "Web application",
+  year: 2026,
+  summary:
+    "A digital transport booking platform that helps travelers search routes, compare transport companies, reserve seats, and manage their tickets online in Burkina Faso.",
+  problem:
+    "Travelers often have to contact transport companies or visit bus stations physically to check schedules, find available seats, and book tickets. This process can be time-consuming and inconvenient.",
+  role:
+    "Designed and developed the platform architecture, built the frontend and backend, implemented route search, seat selection, booking workflows, payment integration foundations, and digital ticket generation.",
+  result:
+    "Built a centralized booking experience with route discovery, transport company information, reservation management, and digital tickets with QR codes.",
+  stack: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Drizzle ORM",
+    "PostgreSQL",
+    "Neon",
+    "Vitest"
+  ],
+  links: {
+    repo: "https://github.com/EUSTACHEH90/sira_app",
+    live: "https://siraapp.vercel.app/",
   },
+},
+
   {
     slug: "invoicing-api",
     title: "Automated Invoicing API",
